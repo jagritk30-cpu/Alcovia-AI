@@ -1,0 +1,33 @@
+# Dependencies and local configuration
+node_modules/
+.env
+.env.*
+*.env
+.npmrc
+
+# Runtime data and logs
+actions_log.jsonl
+*.log
+logs/
+
+# Generated output and caches
+dist/
+build/
+coverage/
+.nyc_output/
+.vite/
+.vitest/
+.cache/
+*.tsbuildinfo
+test-results/
+
+# Local and temporary files
+.DS_Store
+.idea/
+.vscode/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*~
